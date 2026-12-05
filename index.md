@@ -2,9 +2,8 @@
 ---
 layout: default
 title: Home
---
-title: Home
----
+--- 
+
 ## Paolo Fachin
 
 **Previously**
