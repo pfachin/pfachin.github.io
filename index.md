@@ -4,7 +4,8 @@ title: Home
 ---
 
 <div style="display:flex; align-items:center; gap:24px; flex-wrap:wrap; margin-bottom:16px;">
-  <img src="/profilo.jpg" alt="Paolo Fachin" style="width:160px; height:160px; object-fit:cover; border-radius:50%;">
+  <img src="/<img width="459" height="612" alt="P6263527-cr" src="https://github.com/user-attachments/assets/3ffac598-b63e-4da8-9b24-83619ee06088" />
+" alt="Paolo Fachin" style="width:160px; height:160px; object-fit:cover; border-radius:50%;">
   <div style="flex:1; min-width:220px;">
     <h2 style="margin-bottom:8px;">Paolo Fachin</h2>
   </div>
