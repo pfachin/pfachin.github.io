@@ -5,7 +5,7 @@ title: Home
 
 <div style="display:flex; align-items:center; gap:24px; flex-wrap:wrap; margin-bottom:16px;">
   <img src="profilo.jpg" alt="Paolo Fachin" style="width:160px; height:160px; object-fit:cover; border-radius:50%;">
-  <div style="flex:1; min-width:220px;">
+  <div style="flex:1; min-width:300px;">
     <h2 style="margin-bottom:8px;">Paolo Fachin</h2>
   </div>
 </div>
