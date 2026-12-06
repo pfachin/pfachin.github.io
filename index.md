@@ -4,11 +4,13 @@ title: Home
 ---
 
 <div style="display:flex; align-items:center; gap:24px; flex-wrap:wrap; margin-bottom:16px;">
-  <img src="profilo.jpg" alt="Paolo Fachin" style="width:180px; height:180px; object-fit:cover; object-position:50% 0%; border-radius:50%;">
+  <img src="profilo.jpg" alt="Paolo Fachin" style="width:180px; height:180px; object-fit:cover; object-position:50% 10%; border-radius:50%;">
   <div style="flex:1; min-width:300px;">
     <h2 style="margin-bottom:8px;">Paolo Fachin</h2>
   </div>
 </div>
+
+I am a post-doctoral researcher in the theoretical condensed matter physics at the Physics Department of Sapienza - Università di Roma
 
 ---
 **Research interests**
