@@ -10,7 +10,7 @@ title: Home
   </div>
 </div>
 
-<p style="text-align:center;"> I am a post-doctoral researcher in theoretical condensed matter physics at the [Physics Department](https://www.phys.uniroma1.it/it) of [Sapienza - Università di Roma](https://www.uniroma1.it/it/), Italy
+I am a post-doctoral researcher in theoretical condensed matter physics at the [Physics Department](https://www.phys.uniroma1.it/it) of [Sapienza - Università di Roma](https://www.uniroma1.it/it/), Italy
 
 ---
 **Research interests**
