@@ -4,7 +4,7 @@ title: Home
 ---
 
 <div style="display:flex; align-items:center; gap:24px; flex-wrap:wrap; margin-bottom:16px;">
-  <img src="profilo.jpg" alt="Paolo Fachin" style="width:180px; height:180px; object-fit:cover; object-position:50% 10%; border-radius:50%;">
+  <img src="profilo.jpg" alt="Paolo Fachin" style="width:180px; height:180px; object-fit:cover; object-position:45% 15%; border-radius:50%;">
   <div style="flex:1; min-width:300px;">
     <h2 style="margin-bottom:8px;">Paolo Fachin</h2>
   </div>
@@ -38,7 +38,7 @@ The complete list of my publications is on [Google Scholar](https://scholar.goog
 ---
 **Education**
 
-- 2022-2026  **PhD in Physics**, Sapienza Università di Roma, Italy. Supervisors: Francesco Mauri and Francesco Macheda; Thesis: _Lattice dynamics in systems with broken time reversal symmetry_.
+- 2022 - 2026  **PhD in Physics**, Sapienza Università di Roma, Italy. Supervisors: Francesco Mauri and Francesco Macheda; Thesis: _Lattice dynamics in systems with broken time reversal symmetry_.
 - 2020 – 2022 **Master's Degree in Physics**, Sapienza Università di Roma, Italy. Experimental Thesis in photonics with supervisors Tullio Scopigno and Giovanni
 Batignani: _Raman Induced Kerr Effect: a study on the polarization dependent nonlinear vibrational response_.
 - 2017 – 2020 **Bachelor's Degree in Physics**, Sapienza Università di Roma, Italy. Theoretical thesis in statistical mechanics with supervisor Maria Chiara Angelini: _Monte Carlo algorithms for the planted clique problem_
