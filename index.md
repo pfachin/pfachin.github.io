@@ -20,6 +20,7 @@ My current research focuses on lattice dynamics and electron-phonon coupling, wi
 ---
 
 **Selected Publications**
+
 My complete publication list is on [Google Scholar](https://scholar.google.it/citations?hl=en&user=AWOogqcAAAAJ&view_op=list_works&sortby=pubdate).
 
 <p style="font-weight:500; margin:16px 0 4px;">Fundamentals of non-adiabatic vibrational dynamics and responses in pseudopotential and tight-binding calculations</p>
