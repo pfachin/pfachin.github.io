@@ -14,16 +14,33 @@ I am a post-doctoral researcher in theoretical condensed matter physics at the [
 
 ---
 **Research interests**
-
+My current research activity concerns lattice dynamics and electron-phonon coupling with a specific focus on non-adiabatic vibrational responses within an _ab initio_ framework. 
 
 ---
 
 **Selected Publications**
 
+<p style="font-weight:500; margin:16px 0 4px;">Fundamentals of non-adiabatic vibrational dynamics and responses in pseudopotential and tight-binding calculations</p>
+
+- **P. Fachin**, F. Macheda, P. Barone, F. Mauri, *Frequency-dependent electron-phonon coupling and vibrational responses in tight-binding and continuous Dirac models with nuclear velocity correction*, Phys. Rev. B **114**, 264307 (2026). [DOI: 10.1103/ynjg-yzl3](https://doi.org/10.1103/ynjg-yzl3)
+- **P. Fachin**, F. Macheda, P. Barone, F. Mauri, *Nonadiabatic Ehrenfest dynamics with norm-conserving and ultrasoft pseudopotentials with nuclear velocity corrections on the atomic orbitals within the framework of the projector augmented wave method*, Phys. Rev. B **114**, 134302 (2026). [DOI: 10.1103/8fjf-zthz](https://doi.org/10.1103/8fjf-zthz)
+
+<p style="font-weight:500; margin:16px 0 4px;">Interplay between 2D topologically non-trivial states, phonons and their infrared activity</p>
+
+- **P. Fachin**, F. Macheda, P. Barone, F. Mauri, *Infrared markers of topological phase transitions in quantum spin Hall insulators*, npj Comput. Mater. **11**, 307 (2025). [DOI: 10.1038/s41524-025-01780-6](https://doi.org/10.1038/s41524-025-01780-6)
+- **P. Fachin**, F. Macheda, P. Barone, F. Mauri, *Nearly quantized Born effective charges as probes for the topological phase transition in the Haldane and Kane-Mele models*, Phys. Rev. B **110**, L201405 (2024). [DOI: 10.1103/PhysRevB.110.L201405](https://doi.org/10.1103/PhysRevB.110.L201405)
+
+
+
 The complete list of my publications is on [Google Scholar](https://scholar.google.it/citations?hl=en&user=AWOogqcAAAAJ&view_op=list_works&sortby=pubdate).
 
 ---
 **Education**
+
+- 2022-2026  **PhD in Physics**, Sapienza Università di Roma, Italy. Supervisors: Francesco Mauri and Francesco Macheda; Thesis: _Lattice dynamics in systems with broken time reversal symmetry_.
+- 2020 – 2022 **Master's Degree in Physics**, Sapienza Università di Roma, Italy. Experimental Thesis in photonics with supervisors Tullio Scopigno and Giovanni
+Batignani: _Raman Induced Kerr Effect: a study on the polarization dependent nonlinear vibrational response_.
+- 2017 – 2020 **Bachelor's Degree in Physics**, Sapienza Università di Roma, Italy. Theoretical thesis in statistical mechanics with supervisor Maria Chiara Angelini: _Monte Carlo algorithms for the planted clique problem_
 
 ---
 **Contact**
