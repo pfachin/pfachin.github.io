@@ -14,7 +14,8 @@ I am a post-doctoral researcher in theoretical condensed matter physics at the [
 
 ---
 **Research interests**
-My current research activity concerns lattice dynamics and electron-phonon coupling with a specific focus on non-adiabatic vibrational responses within an _ab initio_ framework. 
+
+My current research focuses on lattice dynamics and electron-phonon coupling, with a specific emphasis on non-adiabatic vibrational responses within an _ab initio_ framework. 
 
 ---
 
