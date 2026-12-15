@@ -1,4 +1,11 @@
 title: Paolo Fachin
+description: Paolo Fachin – postdoctoral researcher in theoretical condensed matter physics at Sapienza University of Rome. Lattice dynamics, electron-phonon coupling, topological materials.
+url: "https://pfachin.github.io"
+author: Paolo Fachin
+email: paolo.fachin@uniroma1.it
 theme: minima
 header_pages:
   - gallery.md
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
